@@ -1,16 +1,34 @@
-## Hi there 👋
+👋 Hello! I'm Saloni Vijay Vargiya  
+I'm a Frontend Developer with internship experience, passionate about building responsive, user-friendly, and modern web applications using React.js.
 
-<!--
-**salonivj709/salonivj709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔨 Tech Stack:
 
-Here are some ideas to get you started:
+HTML5, CSS3, JavaScript (ES6+)
+React.js
+React Router
+REST APIs
+Git & GitHub
+Responsive Web Design
+Basic UI/UX (Figma)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Professional Highlights:
+
+Completed a React Developer internship, working on real-world web applications.
+Built reusable React components and implemented clean, scalable UI.
+Collaborated with designers and backend developers to deliver features.
+Focused on performance optimization and responsive layouts.
+Gained hands-on experience with API integration and state management.
+
+🎯 What I Value:
+
+Writing clean and maintainable code
+Creating smooth and intuitive user experiences
+Learning new technologies and improving every day
+Collaboration and clear communication
+
+🚀 Currently:  
+Enhancing my React.js skills, building personal projects, and actively seeking Frontend / React Developer opportunities.
+
+📫 Connect with me:
+
+LinkedIn: https://www.linkedin.com/in/saloni-vijay-4634b1258/
